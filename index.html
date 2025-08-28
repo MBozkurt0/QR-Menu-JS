@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QR Menu</title>
+    <!-- BS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 class="heading text-center">Menümüz</h1>
+
+    <div id="buttons" class="d-flex justify-content-center gap-3">
+      <div class="items">
+        <label for="all">Hepsi</label>
+        <input type="radio" id="all" name="menu" />
+      </div>
+      <div class="items">
+        <label for="breakfast">Kahvaltı</label>
+        <input type="radio" id="breakfast" name="menu" />
+      </div>
+      <div class="items">
+        <label for="lunch">Öğle Yemeği</label>
+        <input type="radio" id="lunch" name="menu" />
+      </div>
+      <div class="items">
+        <label for="shakes">İçecekler</label>
+        <input type="radio" id="shakes" name="menu" />
+      </div>
+    </div>
+
+    <!--Menu List  -->
+    <div id="menu-list">
+      <!-- <a
+        id="card"
+        class="d-flex flex-column flex-md-row text-decoration-none text-dark"
+      >
+        <img
+          src="images/item-1 (1).jpeg"
+          alt="item"
+          class="img-fluid rounded shadow"
+        />
+        <div>
+          <div class="d-flex justify-content-between m-3">
+            <h5 class="fw-bold">Süzme Pankek</h5>
+            <p class="text-success">550tl</p>
+          </div>
+          <p class="lead">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quisquam
+            commodi velit, similique aperiam modi ducimus enim qui, nobis libero
+            quaerat quas delectus voluptatum deserunt dolorum.
+          </p>
+        </div>
+      </a> -->
+    </div>
+
+    <script src="js/main.js" type="module"></script>
+  </body>
+</html>
